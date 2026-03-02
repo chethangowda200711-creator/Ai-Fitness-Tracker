@@ -1,0 +1,4 @@
+﻿src/configs/api.ts(1,19): error TS2307: Cannot find module 'axios' or its corresponding type declarations.
+src/context/AppContext.tsx(8,23): error TS2307: Cannot find module 'react-toastify' or its corresponding type declarations.
+src/pages/Profile.tsx(22,6): error TS6196: 'UserData' is declared but never used.
+src/pages/Profile.tsx(86,21): error TS2339: Property 'put' does not exist on type '{ auth: { login: (credentials: any) => Promise<{ data: { user: UserData; jwt: string; }; }>; register: (credentials: any) => Promise<{ data: { user: UserData; jwt: string; }; }>; }; user: { ...; }; foodLogs: { ...; }; activityLogs: { ...; }; imageAnalysis: { ...; }; }'.

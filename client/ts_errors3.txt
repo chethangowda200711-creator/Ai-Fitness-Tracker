@@ -1,0 +1,32 @@
+src/pages/ActivityLog.tsx(114,15): error TS2322: Type '(v: string) => void' is not assignable to type '(value: string | number) => void'.
+  Types of parameters 'v' and 'value' are incompatible.
+    Type 'string | number' is not assignable to type 'string'.
+      Type 'number' is not assignable to type 'string'.
+src/pages/ActivityLog.tsx(127,15): error TS2322: Type '(v: string) => void' is not assignable to type '(value: string | number) => void'.
+  Types of parameters 'v' and 'value' are incompatible.
+    Type 'string | number' is not assignable to type 'string'.
+      Type 'number' is not assignable to type 'string'.
+src/pages/ActivityLog.tsx(141,15): error TS2322: Type '(v: string) => void' is not assignable to type '(value: string | number) => void'.
+  Types of parameters 'v' and 'value' are incompatible.
+    Type 'string | number' is not assignable to type 'string'.
+      Type 'number' is not assignable to type 'string'.
+src/pages/ActivityLog.tsx(194,17): error TS2322: Type '"ghost"' is not assignable to type '"primary" | "secondary" | "danger" | undefined'.
+src/pages/FoodLog.tsx(211,15): error TS2322: Type '(v: string) => void' is not assignable to type '(value: string | number) => void'.
+  Types of parameters 'v' and 'value' are incompatible.
+    Type 'string | number' is not assignable to type 'string'.
+      Type 'number' is not assignable to type 'string'.
+src/pages/FoodLog.tsx(221,15): error TS2322: Type '(v: string) => void' is not assignable to type '(value: string | number) => void'.
+  Types of parameters 'v' and 'value' are incompatible.
+    Type 'string | number' is not assignable to type 'string'.
+      Type 'number' is not assignable to type 'string'.
+src/pages/FoodLog.tsx(234,15): error TS2322: Type '(v: string) => void' is not assignable to type '(value: string | number) => void'.
+  Types of parameters 'v' and 'value' are incompatible.
+    Type 'string | number' is not assignable to type 'string'.
+      Type 'number' is not assignable to type 'string'.
+src/pages/FoodLog.tsx(313,25): error TS2322: Type '"ghost"' is not assignable to type '"primary" | "secondary" | "danger" | undefined'.
+src/pages/Onboarding.tsx(4,48): error TS2307: Cannot find module '../types' or its corresponding type declarations.
+src/pages/Onboarding.tsx(28,18): error TS7006: Parameter 'prev' implicitly has an 'any' type.
+src/pages/Profile.tsx(170,17): error TS2322: Type '(v: string) => void' is not assignable to type '(value: string | number) => void'.
+  Types of parameters 'v' and 'value' are incompatible.
+    Type 'string | number' is not assignable to type 'string'.
+      Type 'number' is not assignable to type 'string'.
